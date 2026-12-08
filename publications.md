@@ -5,7 +5,7 @@ title: My Publications
 
 ## Publications
 
-**Saddi, K. C.**, Emmerik, T. V., Miglino, D., Poggi, M., Isgrò, F., Tasseron, P., ... & Manfreda, S. (2025). Exploring the Transferability of Image-based algorithms for River Plastic Detection: The Value of Small Mixed Datasets. Water Resources Research.
+**Saddi, K. C.**, van Emmerik, T. H., Miglino, D., Poggi, M., Isgrò, F., Tasseron, P. F., ... & Manfreda, S. (2026). Exploring the transferability of image‐based algorithms for river plastic detection: The value of small mixed data sets. Water Resources Research, 62(4), e2025WR040605.
 
 Marye, A. T., Caramiello, C., De Nardi, D., Miglino, D., Proietti, G., **Saddi, K. C.**, ... & Tauro, F. (2025). Remote sensing for monitoring macroplastics in rivers: A review. Wiley Interdisciplinary Reviews: Water, 12(2), e70020.
 
