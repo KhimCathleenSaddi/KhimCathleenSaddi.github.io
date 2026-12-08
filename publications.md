@@ -13,7 +13,7 @@ Marye, A. T., Caramiello, C., De Nardi, D., Miglino, D., Proietti, G., **Saddi, 
 
 Miglino, D., Jomaa, S., Rode, M., **Saddi, K. C.**, Isgrò, F., & Manfreda, S. (2025). Image processing for continuous river turbidity monitoring–full-scale tests and potential applications. Hydrology and Earth System Sciences, 29(17), 4133-4151.[https://doi.org/10.5194/hess-29-4133-2025](https://doi.org/10.5194/hess-29-4133-2025)
 
-**Saddi, K. C.**, Miglino, D., Isgro, F., Van Emmerik, T. H., & Manfreda, S. (2024, July). Balancing accuracy and efficiency for river plastic monitoring. In IGARSS 2024-2024 IEEE International Geoscience and Remote Sensing Symposium (pp. 3836-3840). IEEE. [10.1109/IGARSS53475.2024.10641940](10.1109/IGARSS53475.2024.10641940)
+**Saddi, K. C.**, Miglino, D., Isgro, F., Van Emmerik, T. H., & Manfreda, S. (2024, July). Balancing accuracy and efficiency for river plastic monitoring. In IGARSS 2024-2024 IEEE International Geoscience and Remote Sensing Symposium (pp. 3836-3840). IEEE. [https://doi.org/10.1109/IGARSS53475.2024.10641940](https://doi.org/10.1109/IGARSS53475.2024.10641940)
 
 Manfreda, S., Miglino, D., **Saddi, K. C.**, Jomaa, S., Eltner, A., Perks, M., ... & Rode, M. (2024). Advancing river monitoring using image-based techniques: challenges and opportunities. Hydrological Sciences Journal, 69(6), 657-677. [https://doi.org/10.1080/02626667.2024.2333846](https://doi.org/10.1080/02626667.2024.2333846)
 
