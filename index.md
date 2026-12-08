@@ -102,7 +102,7 @@ title: Home
   <ul class="publication-list">
     <li>
       <span class="publication-year">2026</span>
-      <p><strong>Saddi, K. C.</strong>, van Emmerik, T. H., Miglino, D., Poggi, M., Isgrò, F., Tasseron, P. F., ... & Manfreda, S. (2026). Exploring the transferability of image‐based algorithms for river plastic detection: The value of small mixed data sets. <em>Water Resources Research, 62(4), e2025WR040605.</em></p>
+      <p><a href=" https://doi.org/10.1029/2025WR040605"><strong>Saddi, K. C.</strong>, van Emmerik, T. H., Miglino, D., Poggi, M., Isgrò, F., Tasseron, P. F., ... & Manfreda, S. (2026). Exploring the transferability of image‐based algorithms for river plastic detection: The value of small mixed data sets. <em>Water Resources Research, 62(4), e2025WR040605.</em></p>
     </li>
     <li>
       <span class="publication-year">2025</span>
