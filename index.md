@@ -86,9 +86,7 @@ title: Home
         <p class="eyebrow">2020 · Children’s book</p>
         <h3><a href="https://zenodo.org/records/22798771" target="_blank" rel="noopener">Mari for the Coasts</a></h3>
         <p>
-          A children’s story about Mari, who journeys through plastic pollution,
-          climate impacts, and community resilience to inspire young readers and adults
-          to care for coastal communities and the environment.
+          This book tells the story of Mari, a curious girl who set out to the sea to help clean up plastics. Her adventure started with meeting a turtle eating plastic, a scarred whale, people living too close to the beach, she also experienced a tsunami herself, and ended up working with communities to promote resilience. Her journey reflects the many shared realities today in the context of climate change. The book is an attempt to help audience, young and adults alike, connect with their communities, and the environment despite the harsh changing world.
         </p>
       </div>
       <a class="text-link" href="https://zenodo.org/records/22798771" target="_blank" rel="noopener">View on Zenodo <span aria-hidden="true">↗</span></a>
