@@ -101,8 +101,8 @@ title: Home
   </div>
   <ul class="publication-list">
     <li>
-      <span class="publication-year">2025</span>
-      <p><strong>Saddi, K. C.</strong>, et al. “Exploring the Transferability of Image-based Algorithms for River Plastic Detection: The Value of Small Mixed Datasets.” <em>Water Resources Research.</em></p>
+      <span class="publication-year">2026</span>
+      <p><strong>Saddi, K. C.</strong>, et al. “Exploring the Transferability of Image-based Algorithms for River Plastic Detection: The Value of Small Mixed Data sets.” <em>Water Resources Research.</em></p>
     </li>
     <li>
       <span class="publication-year">2025</span>
