@@ -102,15 +102,15 @@ title: Home
   <ul class="publication-list">
     <li>
       <span class="publication-year">2026</span>
-      <p><strong>Saddi, K. C.</strong>, van Emmerik, T. H., Miglino, D., Poggi, M., Isgrò, F., Tasseron, P. F., ... & Manfreda, S. (2026). <a href="https://doi.org/10.1029/2025WR040605">Exploring the transferability of image‐based algorithms for river plastic detection: The value of small mixed data sets</a>. <em>Water Resources Research, 62(4), e2025WR040605.</em></p>
+      <p>Thompson, R., Farrelly, T., Carney Almroth, B., O'Meara, N., Varvastian, S., Weeks, M., de Miranda Grilli, N., Beaudoin, S., Mihai, F.-C., Marhoon, A., Jahnke, A., José Alva, J., Bonisoli Alquati, A., Morales Caselles, C., Granek, E., Sparks, C., Stoett, P., <strong>Saddi, K. C.</strong>, Syberg, K., & Weis, J. (2026). Policy Brief: Reaching agreement on priorities for the Global Plastics Treaty: The role of independent science in helping negotiators find common ground</a>. Zenodo. <a href="https://doi.org/10.5281/zenodo.21031820">https://doi.org/10.5281/zenodo.21031820</p>
+    </li>
+    <li>
+      <span class="publication-year">2026</span>
+      <p><strong>Saddi, K. C.</strong>, van Emmerik, T. H., Miglino, D., Poggi, M., Isgrò, F., Tasseron, P. F., ... & Manfreda, S. (2026). Exploring the transferability of image‐based algorithms for river plastic detection: The value of small mixed data sets</a>. <em>Water Resources Research, 62(4), e2025WR040605.</em> <a href="https://doi.org/10.1029/2025WR040605">https://doi.org/10.1029/2025WR040605</p>
     </li>
     <li>
       <span class="publication-year">2025</span>
-      <p>Marye, A. T., Caramiello, C., De Nardi, D., Miglino, D., Proietti, G., <strong>Saddi, K. C.</strong>, ... & Tauro, F. (2025). Remote sensing for monitoring macroplastics in rivers: A review. <em>Wiley Interdisciplinary Reviews: Water, 12</em>(2), e70020.</p>
-    </li>
-    <li>
-      <span class="publication-year">2025</span>
-      <p>Miglino, D., Jomaa, S., Rode, M., <strong>Saddi, K. C.</strong>, Isgrò, F., & Manfreda, S. (2025). Image processing for continuous river turbidity monitoring–full-scale tests and potential applications. <em>Hydrology and Earth System Sciences, 29</em>(17), 4133–4151.</p>
+      <p>Marye, A. T., Caramiello, C., De Nardi, D., Miglino, D., Proietti, G., <strong>Saddi, K. C.</strong>, ... & Tauro, F. (2025). Remote sensing for monitoring macroplastics in rivers: A review</a>. <em>Wiley Interdisciplinary Reviews: Water, 12</em>(2), e70020. <a href="https://doi.org/10.1002/wat2.70020">https://doi.org/10.1002/wat2.70020</p>
     </li>
   </ul>
   <a class="text-link" href="{{ site.baseurl }}/publications">All publications <span aria-hidden="true">↗</span></a>
