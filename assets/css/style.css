@@ -308,6 +308,11 @@ main {
   background: var(--soft-green);
 }
 
+.feature-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
 .feature-card h3 {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;

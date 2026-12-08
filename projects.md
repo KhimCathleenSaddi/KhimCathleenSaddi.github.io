@@ -32,5 +32,5 @@ title: My Research Projects
 * **2020 | Research Graduate Intern**
   ### [CCARPH (Coastal Cities At Risk in the Philippines](https://ccar2.wordpress.com/)
 {:target="_blank"}
-  Assisted in project initiatives through the implementation of the Solar Clean Water System as post-typhoon response in various communities in Camarines Sur, Bicol, and the publication of a book promoting community resilience, and the role of mangroves in climate change adaptation and mitigation entitled "Mari for the Coasts".
+  Assisted in project initiatives through the implementation of the Solar Clean Water System as post-typhoon response in various communities in Camarines Sur, Bicol, and the publication of [Mari for the Coasts](https://zenodo.org/records/22798771), a children's book promoting community resilience and the role of mangroves in climate change adaptation and mitigation.
 {: .custom-list}

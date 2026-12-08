@@ -69,17 +69,31 @@ title: Home
     <p class="eyebrow">Selected work</p>
     <h2 id="work-title">Research with a real-world purpose</h2>
   </div>
-  <article class="feature-card">
-    <div>
-      <p class="eyebrow">2022–2026 · PhD research</p>
-      <h3><a href="https://sites.google.com/view/riverwatch/home-page/">RiverWatch</a></h3>
-      <p>
-        A citizen-science approach to river pollution monitoring, combining optical
-        camera systems and community collaboration to understand pollution in the Sarno River.
-      </p>
-    </div>
-    <a class="text-link" href="{{ site.baseurl }}/projects">More projects <span aria-hidden="true">↗</span></a>
-  </article>
+  <div class="feature-grid">
+    <article class="feature-card">
+      <div>
+        <p class="eyebrow">2022–2026 · PhD research</p>
+        <h3><a href="https://sites.google.com/view/riverwatch/home-page/">RiverWatch</a></h3>
+        <p>
+          A citizen-science approach to river pollution monitoring, combining optical
+          camera systems and community collaboration to understand pollution in the Sarno River.
+        </p>
+      </div>
+      <a class="text-link" href="{{ site.baseurl }}/projects">More projects <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="feature-card">
+      <div>
+        <p class="eyebrow">2020 · Children’s book</p>
+        <h3><a href="https://zenodo.org/records/22798771" target="_blank" rel="noopener">Mari for the Coasts</a></h3>
+        <p>
+          A children’s story about Mari, who journeys through plastic pollution,
+          climate impacts, and community resilience to inspire young readers and adults
+          to care for coastal communities and the environment.
+        </p>
+      </div>
+      <a class="text-link" href="https://zenodo.org/records/22798771" target="_blank" rel="noopener">View on Zenodo <span aria-hidden="true">↗</span></a>
+    </article>
+  </div>
 </section>
 
 <section class="page-section publications-section" id="publications" aria-labelledby="publications-title">
